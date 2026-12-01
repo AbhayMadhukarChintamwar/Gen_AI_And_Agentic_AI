@@ -1,0 +1,66 @@
+gen_ai
+
+# Python virtual environments
+.venv/
+venv/
+env/
+ENV/
+tf_env/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# VS Code local settings
+.vscode/
+
+# Python package/build files
+build/
+dist/
+*.egg-info/
+
+# Environment variables and API keys
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+
+# Machine learning datasets
+dataset/
+datasets/
+data/
+data_raw/
+
+# Trained model files
+*.pkl
+*.pickle
+*.joblib
+*.h5
+*.keras
+*.pt
+*.pth
+*.onnx
+
+# TensorFlow and ML experiment outputs
+logs/
+runs/
+wandb/
+mlruns/
+lightning_logs/
+
+# Large generated files
+*.zip
+*.rar
+*.7z
+
+# Windows files
+Thumbs.db
+Desktop.ini
