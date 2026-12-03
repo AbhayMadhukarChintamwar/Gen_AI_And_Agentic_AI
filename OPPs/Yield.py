@@ -1,6 +1,6 @@
 def generate_numbers():
 
-    num = 3
+    num = 4
     print('Before entering in loop')
 
     while num < 10:
