@@ -65,3 +65,7 @@ lightning_logs/
 Thumbs.db
 Desktop.ini
 apikey.txt
+
+OPPs/node_modules/
+OPPs/package-lock.json
+OPPs/package.json
