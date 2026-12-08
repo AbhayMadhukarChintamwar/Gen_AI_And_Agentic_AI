@@ -69,3 +69,42 @@ apikey.txt
 OPPs/node_modules/
 OPPs/package-lock.json
 OPPs/package.json
+
+
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Node.js
+node_modules/
+
+# Machine Learning models and caches
+models--*/
+CACHEDIR.TAG
+*.h5
+*.pkl
+*.joblib
+*.pt
+*.pth
+
+# Datasets
+datasets/
+dataset/
+*.zip
+
+# IDE
+.vscode/
