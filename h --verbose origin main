@@ -1,0 +1,20 @@
+[33m1358177[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m Add LLM server
+ .gitignore                                  | 41 [32m++++++++++++++++++++++++++++[m[31m-[m
+ LLM_Server/Custom_llm.client.py             |  2 [32m+[m[31m-[m
+ LLM_Server/Custom_llm_Server_huggingface.py |  2 [32m+[m[31m-[m
+ 3 files changed, 42 insertions(+), 3 deletions(-)
+[33m859116c[m commit
+ LLM_Server/Custom_llm.client.py             | 16 [32m+++++++++++[m
+ LLM_Server/Custom_llm_Server_huggingface.py | 43 [32m+++++++++++++++++++++++++++++[m
+ 2 files changed, 59 insertions(+)
+[33ma8d9153[m Add text to image generator feature
+ OPPs/AI_generated_image.png                        |  Bin [31m0[m -> [32m339349[m bytes
+ OPPs/Dataset.ipynb                                 | 1165 [32m+++++++++++++++++++[m[31m-[m
+ OPPs/Decorators.ipynb                              |  317 [32m+++++[m[31m-[m
+ OPPs/model_cache/CACHEDIR.TAG                      |    4 [32m+[m
+ .../adapter_config.json                            |    0
+ .../refs/main                                      |    1 [32m+[m
+ .../config.json                                    |   31 [32m+[m
+ .../model.safetensors                              |  Bin [31m0[m -> [32m267832558[m bytes
+ OPPs/output.png                                    |  Bin [31m0[m -> [32m325433[m bytes
+ 9 files changed, 1481 insertions(+), 37 deletions(-)
