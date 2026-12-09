@@ -9,7 +9,7 @@ venv/
 env/
 ENV/
 tf_env/
-gen_ai/
+gen_ai/ 
 
 # Python cache
 __pycache__/
