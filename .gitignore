@@ -1,4 +1,7 @@
-gen_ai
+
+# ==========================================
+# GEN_AI - Python / LLM / Agentic AI
+# ==========================================
 
 # Python virtual environments
 .venv/
@@ -6,8 +9,9 @@ venv/
 env/
 ENV/
 tf_env/
+gen_ai/
 
-# Python cache files
+# Python cache
 __pycache__/
 *.py[cod]
 *$py.class
@@ -15,10 +19,10 @@ __pycache__/
 # Jupyter Notebook
 .ipynb_checkpoints/
 
-# VS Code local settings
+# VS Code
 .vscode/
 
-# Python package/build files
+# Python build files
 build/
 dist/
 *.egg-info/
@@ -27,19 +31,22 @@ dist/
 .env
 .env.*
 !.env.example
+apikey.txt
+secrets/
+credentials.json
 
 # Logs and temporary files
 *.log
 *.tmp
 *.bak
 
-# Machine learning datasets
+# Datasets
 dataset/
 datasets/
 data/
 data_raw/
 
-# Trained model files
+# Trained ML/DL models
 *.pkl
 *.pickle
 *.joblib
@@ -48,63 +55,41 @@ data_raw/
 *.pt
 *.pth
 *.onnx
+*.safetensors
+*.gguf
+*.bin
 
-# TensorFlow and ML experiment outputs
+# ML experiment outputs
 logs/
 runs/
 wandb/
 mlruns/
 lightning_logs/
 
-# Large generated files
+# Hugging Face downloaded models and caches
+models--*/
+CACHEDIR.TAG
+.cache/
+huggingface/
+
+# Large archives
 *.zip
 *.rar
 *.7z
+*.tar
+*.gz
 
-# Windows files
-Thumbs.db
-Desktop.ini
-apikey.txt
-
+# Node.js
+node_modules/
 OPPs/node_modules/
 OPPs/package-lock.json
 OPPs/package.json
 
+# Windows
+Thumbs.db
+Desktop.ini
 
-
-# Python
-__pycache__/
-*.pyc
-*.pyo
-
-# Virtual environments
-venv/
-.venv/
-env/
-
-# Environment variables
-.env
-.env.*
-
-# Jupyter
-.ipynb_checkpoints/
-
-# Node.js
-node_modules/
-
-# Machine Learning models and caches
-models--*/
-CACHEDIR.TAG
-*.h5
-*.pkl
-*.joblib
-*.pt
-*.pth
-
-# Datasets
-datasets/
-dataset/
-*.zip
-
-# IDE
-.vscode/
+# Other temporary files
+*.swp
+*.swo
+.DS_Store
