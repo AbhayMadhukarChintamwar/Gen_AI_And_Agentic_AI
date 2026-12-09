@@ -43,4 +43,4 @@ async def generate_ans(data:RequestData):
         model = 'gemini-2.5-flash',
         contents = data.prompt
     )
-    return response.text
+    return response.text 
